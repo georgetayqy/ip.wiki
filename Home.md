@@ -8,4 +8,5 @@ Here are the links you can view to get up to speed with what Juke is and what it
 
 * [Source Code](https://github.com/asdfghjkxd/ip)
 * [Releases](https://github.com/asdfghjkxd/ip/releases)
-* [User Guide]()
+* [User Guide (Wiki)](https://github.com/asdfghjkxd/ip/wiki/User-Guide)
+* [User Guide (Webpage)](https://asdfghjkxd.github.io/ip/)
