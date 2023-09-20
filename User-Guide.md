@@ -52,7 +52,7 @@ Finally, run the command `java -jar juke.jar` to start `Juke`!
 
 The following image highlights some important aspect of the GUI:
 
-![GUI](GUI.png)
+![GUI](https://github.com/asdfghjkxd/ip/assets/73705042/bb8f248c-0160-4ced-89bb-394ee82ece17)
 
 ## Notations
 
