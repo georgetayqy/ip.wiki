@@ -1,8 +1,14 @@
 # User Guide
 
-This page contains the index for the User Guide!
+Welcome to the `Juke` User Guide! Through this user guide, you will:
+
+* Learn what is `Juke` and how it can help you to track your tasks
+* Learn the features of `Juke`
+* Learn the commands that `Juke` can understand
 
 Want to view the entire User Guide instead? Click [here](https://asdfghjkxd.github.io/ip/) to view the GitHub Pages website!
+
+Let's get started!
 
 ## Index
 
