@@ -6,12 +6,12 @@ Want to view the entire User Guide instead? Click [here](https://asdfghjkxd.gith
 
 ## Index
 
-* [Getting Started]()
-* [GUI]()
-* [Notations]()
-* [Features]()
-* [Quick Summary]()
-* [Glossary]()
+* [Getting Started](https://github.com/asdfghjkxd/ip/wiki/User-Guide#getting-started)
+* [GUI](https://github.com/asdfghjkxd/ip/wiki/User-Guide#gui)
+* [Notations](https://github.com/asdfghjkxd/ip/wiki/User-Guide#notations)
+* [Features](https://github.com/asdfghjkxd/ip/wiki/User-Guide#features)
+* [Quick Summary](https://github.com/asdfghjkxd/ip/wiki/User-Guide#quick-summary)
+* [Glossary](https://github.com/asdfghjkxd/ip/wiki/User-Guide#glossary)
 
 ---
 
