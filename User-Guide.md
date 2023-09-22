@@ -23,63 +23,84 @@ Let's get started!
 
 ## Getting Started
 
-As `Juke` is a GUI application, you will need to install the relevant Java GUI libraries on 
+As `Juke` is a GUI application, you will need to install the relevant Java GUI libraries on
 your machine.
 
 ### Setting Up
 
-To use `Juke`, you will need to install `Java 11` on your machine. You can find out more on 
-how you can install `Java 11` on your 
-[Windows machine](https://docs.azul.com/core/zulu-openjdk/install/windows), 
+To use `Juke`, you will need to install `Java 11` on your machine. You can find out more on
+how you can install `Java 11` on your
+[Windows machine](https://docs.azul.com/core/zulu-openjdk/install/windows),
 [MacOS machine](https://docs.azul.com/core/zulu-openjdk/install/macos) or
 [Linux machine](https://docs.azul.com/core/zulu-openjdk/install/debian) by clicking on the hyperlinked
 text.
 
-Ensure that you are downloading the latest version of `Java 11` from the websites which contain
+Ensure that you are downloading the latest version of `Java 11` from the websites that contain
 the `JavaFX` library prepackaged in it.
 
 > **⚠️Warning**  
-> If you decide not to use the above `Java 11` JDKs for any reason, ensure that the JDK you 
-> decide to use is at least `Java 11` and you install the relevant `JavaFX` library along 
-> with the installation of the JDK!
+> If you decide not to use the above `Java 11` JDKs for any reason, ensure that the JDK you
+> decide to use is at least `Java 11` and you install the relevant `JavaFX` library along with
+> the installation of the JDK!
 
-Next, head to [this website](https://github.com/asdfghjkxd/ip/releases) and download the latest JAR file 
+Next, head to [this website](https://github.com/asdfghjkxd/ip/releases) and download the latest JAR file
 attached in the latest release of `Juke`.
 
 ### Running `Juke`
 
-Open up your device's terminal or command prompt. Navigate to the location where the JAR file is 
-downloaded into using the `cd` command. Click [here](https://www.educative.io/answers/what-is-cd-in-linux) 
+Open up your device's terminal or command prompt. Navigate to the location where the JAR file is
+downloaded into using the `cd` command. Click [here](https://www.educative.io/answers/what-is-cd-in-linux)
 to learn more about the `cd` command.
 
 Finally, run the command `java -jar juke.jar` to start `Juke`!
 
+### Frequently Asked Questions
+
+Encountered some issues with installing Java or running the JAR file? Here are some common questions you may have!
+
+**Q: Which version of `Java` do I need to install? There's so many versions called `Java 11`!**
+
+**A:** Any version of Java 11 will do! Ensure that the JDK you install comes bundled with the JavaFX 
+library! If you are using the Zulu JDK above, ensure that you install the ones that are tagged with 
+"JDK FX" on the downloads page!
+
+
+**Q: I have downloaded the JAR file, but I can't seem to execute the file!**
+
+**A:** Do check that the correct Java version is being referenced when you execute the command 
+"java -jar juke.jar", if you are unsure, run the command "java --version" to view the current 
+version of Java that is used to execute the JAR file!
+
+To change the default version of Java on your PC, check out <a href="https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux">this guide</a>  
+to find out more on how you can set your PC's "JAVA_HOME" variable to allow the command to properly 
+reference the Java 11 version you installed!
+
 ## GUI
 
-The following image highlights some important aspect of the GUI:
+The following image highlights some important aspects of the GUI:
 
 ![GUI](https://github.com/asdfghjkxd/ip/assets/73705042/bb8f248c-0160-4ced-89bb-394ee82ece17)
 
 ## Notations
 
-Before delving into the different commands that `Juke` can understand, here are some notations used in this User 
-Guide which you should take note of:
+Before delving into the different commands that `Juke` can understand, here are some notations used in this User
+Guide that you should take note of:
 
-| Notation/Symbols                                          | Description                                                                                      |
-|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| [...]                                                     | Square brackets describe mandatory inputs that, <br>if omitted, will cause errors to appear      |
-| <...>                                                     | Angular brackets represents parameters which you need to <br> substitute with your own inputs    |
-| ( ... OR ... ) **or** [ ... OR ... ] **or** ... OR ...    | The "OR" word is used to denote one mandatory <br>input from the two inputs (represented by ...) |
-| ( ... AND ... ) **or** [ ... AND ... ] **or** ... AND ... | The "OR" word is used to denote two mandatory <br>input from the two inputs (represented by ...) |
+| Notation/Symbols                                          | Description                                                                                       |
+|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| [...]                                                     | Square brackets describe mandatory inputs that, <br>if omitted, will cause errors to appear       |
+| <...>                                                     | Angular brackets represent parameters that you need to <br> substitute with your own inputs       |
+| ( ... OR ... ) **or** [ ... OR ... ] **or** ... OR ...    | The "OR" word is used to denote one mandatory <br>input from the two inputs (represented by ...)  |
+| ( ... AND ... ) **or** [ ... AND ... ] **or** ... AND ... | The "AND" word is used to denote two mandatory <br>input from the two inputs (represented by ...) |
 
-## Features 
+## Features
 
 `Juke` is packed full of features to help you track your tasks!
 
 ### Add a `Todo` Task
 
-You can add a `Todo` Task to help you track the tasks that you need to do! `Todo` tasks have 
-no deadlines, and are represented only by its completion status!
+You can add a `Todo` Task to help you track the tasks that you need to do! `Todo` tasks have
+no deadlines, and are represented only by their completion status!
 
 #### Usage
 
@@ -106,7 +127,7 @@ Task added: [T] [] <YOUR TASK NAME>
 
 The following are examples of errors that could happen to the `todo` command:
 
-* `todo`: When the argument is ommitted, an error will occur
+* `todo`: When the task name is omitted, an error will occur
 
 ---
 
@@ -119,11 +140,11 @@ Create a `Deadline` Task to track completable tasks with a deadline!
 `deadline [task name] /by [(DD(- OR /)MM(- OR /)YYYY HH(: or -)MM) OR (DD(- OR /)MM(- OR /)YYYY)]`
 
 * Note the following
-    * `DD`: 2 digit number representing the day
-    * `MM`: 2 digit number representing the month
-    * `YYYY`: 4 digit number representing the year
-    * `HH`: 2 digit number representing the hour in 24 hours
-    * `MM`: 2 digit number representing the minutes
+  * `DD`: 2-digit number representing the day
+  * `MM`: 2-digit number representing the month
+  * `YYYY`: 4-digit number representing the year
+  * `HH`: 2-digit number representing the hour in 24 hours
+  * `MM`: 2-digit number representing the minutes
 
 > **⚠️Warning**  
 > The task name you enter **cannot** just be one or more spaces (" ")!
@@ -145,7 +166,7 @@ Task added: [D] [] <YOUR TASK NAME> by: <TASK DEADLINE>
 
 The following are examples of errors that could happen to the `deadline` command:
 
-* `deadline`, `deadline /by`: When the arguments are ommitted, an error will occur
+* `deadline`, `deadline /by`: When the arguments are omitted, an error will occur
 * `deadline error task /by gibberish`: When the date argument is invalid, an error will occur
 
 ---
@@ -162,11 +183,11 @@ event [task name] /from [(DD(- OR /)MM(- OR /)YYYY HH(: or -)MM) OR (DD(- OR /)M
 ```
 
 * Note the following
-    * `DD`: 2-digit number representing the day
-    * `MM`: 2-digit number representing the month
-    * `YYYY`: 4-digit number representing the year
-    * `HH`: 2-digit number representing the hour in 24 hours
-    * `MM`: 2-digit number representing the minutes
+  * `DD`: 2-digit number representing the day
+  * `MM`: 2-digit number representing the month
+  * `YYYY`: 4-digit number representing the year
+  * `HH`: 2-digit number representing the hour in 24 hours
+  * `MM`: 2-digit number representing the minutes
 
 > **ℹ️ Note**  
 > The date formats used in `event` follows closely to what `deadline` uses!
@@ -191,7 +212,7 @@ Task added: [E] [] <YOUR TASK NAME> (from <TASK START DATE> to <TASK END DATE>)
 
 The following are examples of errors that could happen to the `event` command:
 
-* `event`, `event /from`, `event /from /to`: When the arguments are ommitted, an error will occur
+* `event`, `event /from`, `event /from /to`: When the arguments are omitted, an error will occur
 * `event error task /from gibberish /to gibberish 2`: When the date argument is invalid, an error will occur
 * `event error task 2 /from 01/01/2023 /to 01/01/2000`: When the start date is before the end date, an error will occur
 
@@ -345,7 +366,7 @@ The following are examples of errors that could happen to the `mark` command:
 
 ### Find your Tasks
 
-Need help searching for a Task in your Task list? Use the Find feature to help you search 
+Need help searching for a Task in your Task list? Use the Find feature to help you search
 for the Task that you are looking for!
 
 #### Usage
@@ -388,7 +409,7 @@ The following are examples of errors that could happen to the `mark` command:
 
 ### Sort your Tasks
 
-You can sort your tasks by their description, start date, end date and deadline in ascending 
+You can sort your tasks by their description, start date, end date and deadline in ascending
 or descending order to help you be on task!
 
 #### Usage
@@ -489,5 +510,5 @@ Need a refresher? The following table provides a quick summary of the commands t
 * **GUI**: Graphical User Interface, an interactive interface that permits users to interact with graphical
   elements on the screen to perform tasks
 * **Java**: General-purpose Programming Language that Juke is written in
-* **JavaFX**: A Java GUI library which Juke relies on to generate the graphical interface for users
+* **JavaFX**: A Java GUI library that Juke relies on to generate the graphical interface for users
   to interact with
